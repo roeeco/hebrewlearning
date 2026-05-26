@@ -1,0 +1,10 @@
+{
+  "name": "Hebrew Sentence Builder",
+  "description": "An interactive classroom game for children to learn Hebrew by building vowelized sentences and taking real-life photos of their environment.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
